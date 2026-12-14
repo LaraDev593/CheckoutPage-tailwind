@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: "InterCustom";
+    src: url("./fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@theme {
+    --color-brand: #415BE7;
+    --color-brand-hover: #2F45B9;
+    --color-surface: #fafbfd;
+    --color-danger: #E23710;
+    --color-muted: #818EA1;
+    --font-helvetica: "InterCustom", Arial, sans-serif;
+    --container-desktop: 90rem;
+}
+
+
+
